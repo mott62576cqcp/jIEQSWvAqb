@@ -1,0 +1,17 @@
+import random
+
+# Generate a random list of numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+print(numbers)
+
+# Shuffle the list
+random.shuffle(numbers)
+print(numbers)
+
+# Find the maximum number in the list
+max_num = max(numbers)
+print(max_num)
+
+# Sort the list in descending order
+numbers.sort(reverse=True)
+print(numbers)
